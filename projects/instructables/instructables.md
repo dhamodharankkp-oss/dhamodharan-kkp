@@ -1,14 +1,14 @@
-# Instructables & DIY Maker Projects
+# Instructables
 
 Open-hardware tutorials, BBC micro:bit builds, and hands-on STEM games published on Autodesk Instructables.
 
----
+***
 
 ## Featured Project
 
 ### [Pi Master Challenge – Interactive Micro:bit STEM Game for Learning Pi](instructables/pi-master-challenge.md)
 
-![Pi Master Challenge Micro:bit STEM Game](../../assets/instructables/pi_master_cover.gif)
+![Pi Master Challenge Micro:bit STEM Game](../../.gitbook/assets/pi_master_cover.gif)
 
 * **Platform:** BBC micro:bit & Microsoft MakeCode (Block Coding)
 * **Published Guide:** [Instructables Tutorial](https://www.instructables.com/Pi-Master-Challenge-Interactive-Microbit-STEM-Game/)
@@ -19,8 +19,9 @@ Open-hardware tutorials, BBC micro:bit builds, and hands-on STEM games published
 
 [Read the full step-by-step guide](instructables/pi-master-challenge.md)
 
----
+***
 
 ## Related Sections
+
 * [**Tinkering & Creative Coding**](../tinkering/turtle-art/turtle-art.md)
 * [**Toy Designs, Products & EdTech Manipulatives**](../toy-designs-and-products.md)

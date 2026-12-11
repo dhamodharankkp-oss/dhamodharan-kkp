@@ -1,6 +1,8 @@
+# Turtle Art – Mathematical Patterns
+
 > For the complete documentation index, see [llms.txt](https://dhamodharankkp.gitbook.io/dhamodharan-kkp/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://dhamodharankkp.gitbook.io/dhamodharan-kkp/projects/tinkering/turtle-art/turtle-art-mathematical-patterns.md).
 
-# Turtle Art – Mathematical Patterns
+## Turtle Art – Mathematical Patterns
 
 Turtle Art – Mathematical Patterns Using Code and 3D Printing
 
@@ -11,7 +13,7 @@ Introduction
 In this project, mathematical patterns are created using **block-based Turtle Art**, exported as digital images, converted into vector graphics, and finally transformed into **3D-printed objects**.\
 The process connects **math, programming, and fabrication**, helping learners understand how abstract rules generate complex and beautiful forms.
 
-#### Project Objective
+**Project Objective**
 
 The objective of this project is to explore **mathematical patterns, symmetry, and angles** through **Turtle Art coding**, and to convert algorithmically generated drawings into **physical artifacts using 3D printing**.
 
@@ -24,9 +26,9 @@ The objective of this project is to explore **mathematical patterns, symmetry, a
 * Importing SVG files into **Tinkercad** for 3D modeling
 * Producing a **3D-printed mathematical pattern** using slicing software
 
-#### Concept Overview
+**Concept Overview**
 
-The pattern is generated in a **Turtle Art environment**, where a turtle follows instructions such as *forward* and *right turn*. The complexity of the final design comes from **repetition and rotation**, not from drawing complex shapes directly.
+The pattern is generated in a **Turtle Art environment**, where a turtle follows instructions such as _forward_ and _right turn_. The complexity of the final design comes from **repetition and rotation**, not from drawing complex shapes directly.
 
 **Core Coding Logic**
 
@@ -43,7 +45,7 @@ The pattern is generated in a **Turtle Art environment**, where a turtle follows
 
 This shows how **simple rules**, when repeated, generate **complex geometry**.
 
-#### Mathematics Behind the Pattern
+**Mathematics Behind the Pattern**
 
 This Turtle Art project demonstrates:
 
@@ -61,9 +63,9 @@ By changing values such as:
 
 students can experiment and immediately observe new mathematical patterns.
 
-<figure><img src="https://540581705-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FA39oIeXvmqfpLbOLBCkH%2Fuploads%2F3ec8KfcKHJlDRvqQBZKx%2FScreenshot%202025-12-12%20134401.png?alt=media&amp;token=2012fad5-45cf-457b-969b-99fc32878716" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://540581705-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FA39oIeXvmqfpLbOLBCkH%2Fuploads%2F3ec8KfcKHJlDRvqQBZKx%2FScreenshot%202025-12-12%20134401.png?alt=media&#x26;token=2012fad5-45cf-457b-969b-99fc32878716" alt=""><figcaption></figcaption></figure>
 
-#### Digital Fabrication Workflow
+**Digital Fabrication Workflow**
 
 1. **Pattern Creation**
    * Pattern created using **Turtle Art block coding**
@@ -74,18 +76,15 @@ students can experiment and immediately observe new mathematical patterns.
    * SVG imported into **Tinkercad**
    * Lines extruded to create thickness
    * Model scaled and adjusted for printability
+4.  **Slicing & Printing**
 
-{% embed url="<https://www.tinkercad.com/things/51bKGB1BuQm-turtle-art-patterns>" %}
+    * Model exported as STL
+    * Sliced using **Creality slicing software**
+    * Printed using PLA filament on an FDM 3D printer
 
-1. **Slicing & Printing**
+    <figure><img src="https://540581705-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FA39oIeXvmqfpLbOLBCkH%2Fuploads%2FRkXyhVu7NzVX9eqzotmb%2FPXL_20251212_174143584%20(1).jpg?alt=media&#x26;token=9b9319c2-2696-49ab-aece-9aa965315afa" alt="" width="188"><figcaption></figcaption></figure>
 
-   * Model exported as STL
-   * Sliced using **Creality slicing software**
-   * Printed using PLA filament on an FDM 3D printer
-
-   <figure><img src="https://540581705-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FA39oIeXvmqfpLbOLBCkH%2Fuploads%2FRkXyhVu7NzVX9eqzotmb%2FPXL_20251212_174143584%20(1).jpg?alt=media&amp;token=9b9319c2-2696-49ab-aece-9aa965315afa" alt="" width="188"><figcaption></figcaption></figure>
-
-#### Educational Significance
+**Educational Significance**
 
 This project helps learners:
 
@@ -97,7 +96,7 @@ This project helps learners:
 
 Turtle Art is especially powerful for **K–12 education**, as it lowers the barrier to coding while strengthening mathematical reasoning.
 
-#### Design Tools and Materials
+**Design Tools and Materials**
 
 **Software & Platforms:**
 
@@ -112,14 +111,14 @@ Turtle Art is especially powerful for **K–12 education**, as it lowers the bar
 * PLA filament
 * Standard nozzle (0.4 mm recommended)
 
-#### Expected Outcome
+**Expected Outcome**
 
 * A **Turtle Art–generated mathematical pattern**
 * A clean **SVG vector file** suitable for fabrication
 * A **3D-printed geometric pattern artifact**
 * A reusable **coding template** for pattern exploration
 
-#### Broader Impact
+**Broader Impact**
 
 This project shows that **Turtle Art is more than drawing**—it is a gateway to:
 
