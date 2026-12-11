@@ -29,3 +29,7 @@
   * [Pi Master Challenge](projects/instructables/instructables/pi-master-challenge.md)
 
 * [iNaturalist & Biodiversity](projects/inaturalist/inaturalist.md)
+
+## Reflections & Stories
+
+* [One Book, A 20-Year Journey, and Many Thanks](one-book-20-year-journey.md)
